@@ -1,16 +1,47 @@
-## Hi there 👋
+# BeyondLimitLab
 
-<!--
-**beyondlimitlab/beyondlimitlab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS Developer · Product Builder · AI SaaS Explorer  
 
-Here are some ideas to get you started:
+Building emotionally intelligent applications with clean architecture and scalable backend design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Featured Projects
+
+### Lovel  
+An emotional letter app built with SwiftUI + Firebase.  
+Focus: real-time sync, account deletion flow, user-generated content system.
+
+### IBox  
+Private secure storage app for sensitive data.  
+Focus: local encryption, secure architecture, privacy-first design.
+
+### AboutTime  
+Productivity time tracking application.  
+Focus: habit systems, clean UI, behavioral design.
+
+---
+
+## 🛠 Tech Stack
+
+- SwiftUI
+- Firebase (Auth · Firestore · Storage)
+- MVVM Architecture
+- REST & Realtime Systems
+- Git & GitHub
+- GitHub Pages
+
+---
+
+## 🎯 Current Focus
+
+- AI-assisted SaaS tools
+- Emotion-driven product design
+- Scalable backend architecture
+- Clean user identity & data lifecycle management
+
+---
+
+## 📬 Contact
+
+Developer Email: beyondlimitlab@gmail.com
